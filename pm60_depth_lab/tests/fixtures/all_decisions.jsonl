@@ -1,0 +1,23 @@
+# synthetic decisions — not live orders
+{"decision_id":"ACCEPT-BUY-YES","ticker":"SYNTH-ACCEPT-20261229","decision_utc":"2026-12-29T12:00:00+00:00","side":"YES","action":"buy","limit_dollars":"0.96"}
+{"decision_id":"MIRROR-BUY-NO","ticker":"SYNTH-MIRROR-NO-20261229","decision_utc":"2026-12-29T12:00:00+00:00","side":"NO","action":"buy","limit_dollars":"0.07"}
+{"decision_id":"SELL-YES","ticker":"SYNTH-SELL-YES-20261229","decision_utc":"2026-12-29T12:00:00+00:00","side":"YES","action":"sell","limit_dollars":"0.90"}
+{"decision_id":"SELL-NO","ticker":"SYNTH-SELL-NO-20261229","decision_utc":"2026-12-29T12:00:00+00:00","side":"NO","action":"sell","limit_dollars":"0.04"}
+{"decision_id":"FRAC-BUY-YES","ticker":"SYNTH-FRAC-20261229","decision_utc":"2026-12-29T12:00:00+00:00","side":"YES","action":"buy","limit_dollars":"0.96"}
+{"decision_id":"OOO-BUY-YES","ticker":"SYNTH-OOO-20261229","decision_utc":"2026-12-29T12:00:00+00:00","side":"YES","action":"buy","limit_dollars":"0.96"}
+{"decision_id":"NORECEIPT-BUY-YES","ticker":"SYNTH-NORECEIPT-20261229","decision_utc":"2026-12-29T12:00:00+00:00","side":"YES","action":"buy","limit_dollars":"0.96"}
+{"decision_id":"EXPIRY-BOUND-BUY-YES","ticker":"SYNTH-EXPIRY-BOUND-20261229","decision_utc":"2026-12-29T12:00:00+00:00","side":"YES","action":"buy","limit_dollars":"0.96"}
+{"decision_id":"EXPIRY-ON-STAMP-BUY-YES","ticker":"SYNTH-EXPIRY-ON-20261229","decision_utc":"2026-12-29T12:00:09+00:00","side":"YES","action":"buy","limit_dollars":"0.96"}
+{"decision_id":"EXPIRY-AFTER-STAMP-BUY-YES","ticker":"SYNTH-EXPIRY-AFTER-20261229","decision_utc":"2026-12-29T12:00:19+00:00","side":"YES","action":"buy","limit_dollars":"0.96"}
+{"decision_id":"LATE-BUY-YES","ticker":"SYNTH-LATE-20261229","decision_utc":"2026-12-29T12:00:00+00:00","side":"YES","action":"buy","limit_dollars":"0.50"}
+{"decision_id":"STRIKE-A-BUY-YES","ticker":"SYNTH-STRIKE-A-20261229","decision_utc":"2026-12-29T12:00:00+00:00","side":"YES","action":"buy","limit_dollars":"0.96"}
+{"decision_id":"STRIKE-B-BUY-YES","ticker":"SYNTH-STRIKE-B-20261229","decision_utc":"2026-12-29T12:00:00+00:00","side":"YES","action":"buy","limit_dollars":"0.96"}
+{"decision_id":"CROSSED-BUY-YES","ticker":"SYNTH-CROSSED-20261229","decision_utc":"2026-12-29T12:00:00+00:00","side":"YES","action":"buy","limit_dollars":"0.96"}
+{"decision_id":"CONFLICT-BUY-YES","ticker":"SYNTH-CONFLICT-20261229","decision_utc":"2026-12-29T12:00:00+00:00","side":"YES","action":"buy","limit_dollars":"0.96"}
+{"decision_id":"DELTA-BUY-YES","ticker":"SYNTH-DELTA-20261229","decision_utc":"2026-12-29T12:00:00+00:00","side":"YES","action":"buy","limit_dollars":"0.96"}
+{"decision_id":"INVERT-BUY-YES","ticker":"SYNTH-INVERT-20261229","decision_utc":"2026-12-29T12:00:00+00:00","side":"YES","action":"buy","limit_dollars":"0.96"}
+{"decision_id":"GAP-BUY-YES","ticker":"SYNTH-GAP-20261229","decision_utc":"2026-12-29T12:00:00+00:00","side":"YES","action":"buy","limit_dollars":"0.96"}
+{"decision_id":"CEILING-BUY-YES","ticker":"SYNTH-CEILING-20261229","decision_utc":"2026-12-29T12:00:00+00:00","side":"YES","action":"buy","limit_dollars":"0.96"}
+{"decision_id":"NOLIMIT-BUY-YES","ticker":"SYNTH-NOLIMIT-20261229","decision_utc":"2026-12-29T12:00:00+00:00","side":"YES","action":"buy"}
+{"decision_id":"NUMERIC-BUY-YES","ticker":"SYNTH-NUMERIC-20261229","decision_utc":"2026-12-29T12:00:00+00:00","side":"YES","action":"buy","limit_dollars":"0.96"}
+{"decision_id":"NAIVE-BUY-YES","ticker":"SYNTH-NAIVE-20261229","decision_utc":"2026-12-29T12:00:00+00:00","side":"YES","action":"buy","limit_dollars":"0.96"}

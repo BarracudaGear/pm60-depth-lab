@@ -1,0 +1,11 @@
+source,line_number,ticker,reason,detail
+tests/fixtures/all_snapshots.jsonl,10,SYNTH-NORECEIPT-20261229,missing_receipt_time,receipt time quarantined; not invented
+tests/fixtures/all_snapshots.jsonl,13,SYNTH-EXPIRY-AFTER-20261229,observation_exchange_after_expiry,exchange stamp after expiry
+tests/fixtures/all_snapshots.jsonl,17,SYNTH-CROSSED-20261229,crossed_book,record rejected
+tests/fixtures/all_snapshots.jsonl,20,SYNTH-DELTA-20261229,delta_not_applied,deltas unsupported; stream stays broken until a newer complete snapshot
+tests/fixtures/all_snapshots.jsonl,22,SYNTH-DELTA-20261229,delta_not_applied,deltas unsupported; stream stays broken until a newer complete snapshot
+tests/fixtures/all_snapshots.jsonl,29,SYNTH-NUMERIC-20261229,no_bids_price_not_decimal_string,record rejected
+tests/fixtures/all_snapshots.jsonl,30,SYNTH-NAIVE-20261229,exchange_utc_naive_timestamp,record rejected
+tests/fixtures/all_snapshots.jsonl,31,,invalid_json,record rejected
+tests/fixtures/all_snapshots.jsonl,18,SYNTH-CONFLICT-20261229,conflicting_duplicate,same ticker exchange sequence with different books
+tests/fixtures/all_snapshots.jsonl,19,SYNTH-CONFLICT-20261229,conflicting_duplicate,same ticker exchange sequence with different books

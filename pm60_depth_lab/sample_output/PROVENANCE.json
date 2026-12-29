@@ -1,0 +1,54 @@
+{
+  "tool": "pm60_depth_lab",
+  "version": "0.1.0",
+  "round": "PM60-round-2-synthetic-only",
+  "external_downloads": false,
+  "vendor_research": false,
+  "live_trading": false,
+  "credentials": false,
+  "real_samples": [],
+  "clock": {
+    "authoritative": "receipt_replay",
+    "diagnostic_only": "exchange_clock_diagnostic",
+    "freshness_seconds": "5",
+    "freshness_clock": "receipt_age_for_receipt_replay__exchange_age_for_diagnostic",
+    "stale_when": "age > freshness_seconds"
+  },
+  "inputs": [
+    {
+      "path": "tests/fixtures/all_snapshots.jsonl",
+      "sha256": "a074fc0f07359a4b0e51e04e1d5df624640944c5a612c915557ceded17e9cdc0",
+      "records": 30,
+      "kind": "synthetic_fixture"
+    },
+    {
+      "path": "tests/fixtures/all_decisions.jsonl",
+      "sha256": "aa18c789a5aca8f539a9699f12c5759a3c1857fc4a30472f2503c5517cbd67eb",
+      "records": 22,
+      "kind": "synthetic_fixture"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "fills_receipt.csv",
+      "sha256": "cd35504e58213264844eaaab07cc82ac4b24dc22d664df4d9ae88fdbb19bf387"
+    },
+    {
+      "path": "fills_exchange_diagnostic.csv",
+      "sha256": "fa688162b9dca30948fcdfadcca58b305ca377ab601464b435db7d21a3d6df69"
+    },
+    {
+      "path": "quarantine.csv",
+      "sha256": "314d81a30a58ea8aec4f71086b422505018ff007a1cb3c8c4c443cbc554e576d"
+    },
+    {
+      "path": "coverage.csv",
+      "sha256": "8f85c3cc1979049e269001be3e619f85108b898d6e93e5494d73ad0b5e9fca19"
+    },
+    {
+      "path": "acceptance_replay.json",
+      "sha256": "400e647fc44e2df1259eee2ea35badb689d7457fc3d5e8547d050c221ff8b84b"
+    }
+  ],
+  "note": "No real market sample qualified. Parser accepts JSONL snapshots only. Delta rows are rejected and break the book until a newer complete snapshot. Receipt times are never invented."
+}

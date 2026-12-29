@@ -1,0 +1,27 @@
+test_acceptance_five_and_ten_at_plus_1s (test_depth_lab.DepthLabTest) ... ok
+test_buy_ceiling_and_omitted_limit (test_depth_lab.DepthLabTest) ... ok
+test_cli_writes_sample_and_refuses_parquet (test_depth_lab.DepthLabTest) ... ok
+test_cross_strike_isolation_and_coverage (test_depth_lab.DepthLabTest) ... ok
+test_crossed_conflict_numeric_and_naive_are_unknown (test_depth_lab.DepthLabTest) ... ok
+test_delta_without_baseline_then_resume_requires_fresh_snapshot (test_depth_lab.DepthLabTest) ... ok
+test_early_stamp_delivered_late_is_invisible_until_receipt (test_depth_lab.DepthLabTest) ... ok
+test_exact_expiry_boundary_and_one_microsecond_after (test_depth_lab.DepthLabTest) ... ok
+test_exchange_clock_would_have_looked_ahead_at_plus_1s (test_depth_lab.DepthLabTest) ... ok
+test_fractional_depth_and_unsorted_levels (test_depth_lab.DepthLabTest) ... ok
+test_inline_boundary_sequence_and_unsorted_direct (test_depth_lab.DepthLabTest) ... ok
+test_inverted_yes_no_arithmetic (test_depth_lab.DepthLabTest) ... ok
+test_late_receipt_does_not_change_plus_1s (test_depth_lab.DepthLabTest) ... ok
+test_mirrored_buy_no_uses_yes_bid_complement (test_depth_lab.DepthLabTest) ... ok
+test_missing_receipt_is_quarantined_and_not_invented (test_depth_lab.DepthLabTest) ... ok
+test_out_of_order_exchange_stamp_does_not_overwrite (test_depth_lab.DepthLabTest) ... ok
+test_plus_10s_is_stale_not_zero_liquidity (test_depth_lab.DepthLabTest) ... ok
+test_plus_3s_is_zero_within_limit_after_replacement (test_depth_lab.DepthLabTest) ... ok
+test_sell_yes_and_sell_no_respect_floors (test_depth_lab.DepthLabTest) ... ok
+test_snapshot_replaces_book_and_sequence_gap_is_not_a_delta_break (test_depth_lab.DepthLabTest) ... ok
+test_statuses_are_explicit_and_unknown_is_not_zero (test_depth_lab.DepthLabTest) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.169s
+
+OK
+EXIT:0

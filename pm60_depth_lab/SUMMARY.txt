@@ -1,0 +1,5 @@
+Result: Synthetic-only pm60_depth_lab replays displayed depth for 1/5/10/50 contracts at 1/3/10s and keeps full, partial, zero, and unknown distinct.
+Evidence: Acceptance buy-YES +1s is 5-lot VWAP 0.954 (0.95x3+0.96x2) and 10-lot VWAP 0.95625 on 8 contracts; the exchange +0.8s / receipt +2s update does not change +1s; +3s is zero inside the $0.96 limit; +10s is unknown/stale_quote with 50 displayed, not zero.
+Tests: PYTHONPATH=src python3 -m unittest discover -s tests -v — 21 tests, OK, exit 0 (tests/ACTUAL_TEST_OUTPUT.txt). CLI wrote sample_output including acceptance_replay.json.
+Limitations: No live book or vendor sample; deltas are rejected; receipt times are never invented; asks are complemented bids; no fill is guaranteed; Parquet is refused.
+Open decision: A crossed, malformed, conflicting, or delta event clears the prior book until a newer complete snapshot. Confirm if the last good book should be kept instead.
